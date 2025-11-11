@@ -1,0 +1,8 @@
+[
+    {
+        "contactId": "ABC123",
+        "countryCode": "+60",
+        "number": 12345678,
+        "phoneType": "Personal"
+    }
+]
